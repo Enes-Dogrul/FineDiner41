@@ -1,0 +1,230 @@
+body {
+  background-color: #f4f1e1; 
+  padding-top: 70px;
+}
+.navbar {
+  background-color: #5a6e3f !important; 
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.navbar .nav-link, .navbar .navbar-brand {
+  color: white !important;
+  font-weight: bold;
+}
+.navbar .nav-link:hover {
+  color: #d4c9a3 !important; 
+}
+.navbar .nav-link.active {
+  color: #d4c9a3 !important;
+  border-bottom: 2px solid #d4c9a3;
+}
+.logo {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+.yemek-card {
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  background-color: #fffff5; 
+  margin-bottom: 30px;
+  border: none;
+}
+
+.yemek-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+
+.card-img-custom {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  border-radius: 28px 28px 0 0;
+}
+
+.yemek-card:hover .card-img-custom {
+  transform: scale(1.03);
+}
+
+
+.card-content {
+  padding: 20px 22px 25px 22px;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #5a6e3f; 
+  margin-bottom: 12px;
+  letter-spacing: -0.3px;
+}
+
+.bg-watergreen {
+  background-color: #5a6e3f !important; 
+}
+
+.btn.bg-watergreen {
+  background-color: #5a6e3f;
+  color: white;
+  border: none;
+  padding: 8px 22px;
+  border-radius: 40px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn.bg-watergreen:hover {
+  background-color: #3e4d2a; 
+  transform: scale(1.02);
+}
+
+
+.menu-table {
+  background-color: #fff9ef; 
+  border-radius: 20px;
+  padding: 15px;
+  border: 1px solid #c4b47a;
+  margin-top: 15px;
+}
+
+.menu-table th {
+  background-color: #5a6e3f; 
+  color: white;
+  padding: 10px;
+  border-radius: 12px 12px 0 0;
+}
+
+.menu-table td {
+  text-align: center;
+  padding: 8px;
+}
+
+
+.comments-section {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 2px dashed #e0e0e0;
+}
+
+.comment-box {
+  background-color: #f8f9fa;
+  border-radius: 16px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-left: 4px solid #5a6e3f; 
+}
+
+
+#scroll-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 20px;
+  background-color: #5a6e3f;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 20px;
+  display: none;
+  z-index: 100;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#scroll-to-top:hover {
+  background-color: #d4a843; 
+  transform: translateY(-3px);
+}
+
+
+.anasayfa-gorsel {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 28px 28px 0 0;
+}
+
+.ana-card {
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+  border: none;
+  background-color: #fffff5;
+}
+
+
+.piknik-card {
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+  margin-bottom: 30px;
+  background: #fffff5;
+  border: none;
+}
+
+.piknik-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.piknik-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 28px 28px 0 0;
+}
+
+.fiyat-tablosu {
+  background-color: #f2f0e6; 
+  border-radius: 20px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.fiyat-tablosu table {
+  margin-bottom: 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.fiyat-tablosu th {
+  background-color: #5a6e3f;
+  color: white;
+}
+
+
+@media (max-width: 768px) {
+  .card-img-custom, .piknik-img {
+    height: 200px;
+  }
+  
+  .card-title {
+    font-size: 1.3rem;
+  }
+  
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+  .yemek-card, .piknik-card {
+    border-radius: 22px;
+  }
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  color: #5a6e3f !important;
+}
+
+.text-center {
+  color: #5a6e3f;
+}
